@@ -27,7 +27,7 @@ description: AI 产品经理工作导航器。当用户提出任何 AI 产品相
 | 要写 PRD/产品文档 | S6 | ai-prd-writing |
 | 要动手构建 Agent/Skill | S7 | agent-skill-builder |
 | 问效果评估/上线后出问题 | S8-S9 | ai-eval-iteration |
-| 明确限时（面试/60分钟/黑客松） | M1 | interview-sprint |
+| 明确限时（Demo/60 分钟/黑客松） | M1 | demo-sprint |
 
 情境不明时，问一个问题定位（不要连环追问）："你现在手里有什么（一个模糊想法 / 一个明确需求 / 一份分析 / 一个方案 / 一个上线产品）？想得到什么？"
 
